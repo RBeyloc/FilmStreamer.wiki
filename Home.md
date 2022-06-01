@@ -1,10 +1,10 @@
-# Welcome to the FilmStreamer wiki!# 
+# Welcome to the FilmStreamer wiki!
 
-## (0) Basic Spring Boot Film Streamer REST Server## 
-## FilmStreamer0## 
-## Preliminary works:## 
+## (0) Basic Spring Boot Film Streamer REST Server
+## FilmStreamer0 
+### Preliminary works: 
 
-### Create new project on IntelliJIdea (with SpringInitiallizer plugin installed).### 
+**** Create new project on IntelliJIdea (with SpringInitiallizer plugin installed).****
 Selected JDK 18
 MavenProject
 Java 17
