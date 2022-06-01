@@ -4,13 +4,13 @@
 ## FilmStreamer0 
 ### Preliminary works: 
 
-**** Create new project on IntelliJIdea (with SpringInitiallizer plugin installed).****
+**Create new project on IntelliJIdea (with SpringInitiallizer plugin installed).**
 Selected JDK 18
 MavenProject
 Java 17
 
-### Dependencies:### 
-### Developer tools: ### Lombok(autogenerate getters, setters,...) and Spring Boot Dev Tools(autodeploy changes)
+**Dependencies:** 
+**Developer tools:** Lombok(autogenerate getters, setters,...) and Spring Boot Dev Tools(autodeploy changes)
 ### Web:###  Spring Web and Rest Repositories
 ### Template Engine:###  Thymeleaf (optional)
 ### SQL: ### Spring Data JPA and H2 Database
