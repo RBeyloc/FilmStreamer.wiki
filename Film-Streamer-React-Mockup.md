@@ -1,0 +1,1 @@
+[Mosk Up React Word](https://github.com/RBeyloc/FilmStreamer/blob/master/src/main/resources/documents/MOCKUP.docx)
